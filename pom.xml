@@ -31,10 +31,49 @@
          unit-test in them. -->
     <sonar.coverage.exclusions>**/*.java</sonar.coverage.exclusions>
 
-    <sonar.issue.ignore.multicriteria>e1</sonar.issue.ignore.multicriteria>
+    <sonar.issue.ignore.multicriteria>e1,e2,e3,e4,e5,e6,e7,e8,e9,e10,e11,e12,e13,e14</sonar.issue.ignore.multicriteria>
     <!-- The examples print their results; System.out is the program's output, not logging. -->
     <sonar.issue.ignore.multicriteria.e1.ruleKey>java:S106</sonar.issue.ignore.multicriteria.e1.ruleKey>
     <sonar.issue.ignore.multicriteria.e1.resourceKey>**/*.java</sonar.issue.ignore.multicriteria.e1.resourceKey>
+    <!-- Every flagged array comes from toCharArray() on a literal of known length; the index is always in range. -->
+    <sonar.issue.ignore.multicriteria.e2.ruleKey>javabugs:S6466</sonar.issue.ignore.multicriteria.e2.ruleKey>
+    <sonar.issue.ignore.multicriteria.e2.resourceKey>**/*.java</sonar.issue.ignore.multicriteria.e2.resourceKey>
+    <!-- The listings compare strings with == on purpose: that is what the article explains. -->
+    <sonar.issue.ignore.multicriteria.e3.ruleKey>java:S4973</sonar.issue.ignore.multicriteria.e3.ruleKey>
+    <sonar.issue.ignore.multicriteria.e3.resourceKey>**/basics/**/*.java</sonar.issue.ignore.multicriteria.e3.resourceKey>
+    <!-- The discarded toUpperCase() result is the immutability example. -->
+    <sonar.issue.ignore.multicriteria.e4.ruleKey>java:S2201</sonar.issue.ignore.multicriteria.e4.ruleKey>
+    <sonar.issue.ignore.multicriteria.e4.resourceKey>**/basics/**/*.java</sonar.issue.ignore.multicriteria.e4.resourceKey>
+    <!-- split(".") and replaceAll(".", "") show that the dot matches any character. -->
+    <sonar.issue.ignore.multicriteria.e5.ruleKey>java:S9353</sonar.issue.ignore.multicriteria.e5.ruleKey>
+    <sonar.issue.ignore.multicriteria.e5.resourceKey>**/basics/**/*.java</sonar.issue.ignore.multicriteria.e5.resourceKey>
+    <!-- Same example as e5. -->
+    <sonar.issue.ignore.multicriteria.e6.ruleKey>java:S2639</sonar.issue.ignore.multicriteria.e6.ruleKey>
+    <sonar.issue.ignore.multicriteria.e6.resourceKey>**/basics/**/*.java</sonar.issue.ignore.multicriteria.e6.resourceKey>
+    <!-- replaceAll() next to replace() is the comparison the article draws. -->
+    <sonar.issue.ignore.multicriteria.e7.ruleKey>java:S5361</sonar.issue.ignore.multicriteria.e7.ruleKey>
+    <sonar.issue.ignore.multicriteria.e7.resourceKey>**/basics/**/*.java</sonar.issue.ignore.multicriteria.e7.resourceKey>
+    <!-- compareTo() of a string with itself shows the result 0. -->
+    <sonar.issue.ignore.multicriteria.e8.ruleKey>java:S2121</sonar.issue.ignore.multicriteria.e8.ruleKey>
+    <sonar.issue.ignore.multicriteria.e8.resourceKey>**/basics/**/*.java</sonar.issue.ignore.multicriteria.e8.resourceKey>
+    <!-- The NullPointerException on input.equals() is caught and printed on purpose. -->
+    <sonar.issue.ignore.multicriteria.e9.ruleKey>javabugs:S2259</sonar.issue.ignore.multicriteria.e9.ruleKey>
+    <sonar.issue.ignore.multicriteria.e9.resourceKey>**/basics/**/*.java</sonar.issue.ignore.multicriteria.e9.resourceKey>
+    <!-- new String("Java") shows the second object outside the pool. -->
+    <sonar.issue.ignore.multicriteria.e10.ruleKey>java:S2129</sonar.issue.ignore.multicriteria.e10.ruleKey>
+    <sonar.issue.ignore.multicriteria.e10.resourceKey>**/basics/**/*.java</sonar.issue.ignore.multicriteria.e10.resourceKey>
+    <!-- Each listing repeats its literal so that every line reads on its own in the article. -->
+    <sonar.issue.ignore.multicriteria.e11.ruleKey>java:S1192</sonar.issue.ignore.multicriteria.e11.ruleKey>
+    <sonar.issue.ignore.multicriteria.e11.resourceKey>**/basics/**/*.java</sonar.issue.ignore.multicriteria.e11.resourceKey>
+    <!-- The formatting chapter is about String.format(), not printf(). -->
+    <sonar.issue.ignore.multicriteria.e12.ruleKey>java:S9413</sonar.issue.ignore.multicriteria.e12.ruleKey>
+    <sonar.issue.ignore.multicriteria.e12.resourceKey>**/basics/**/*.java</sonar.issue.ignore.multicriteria.e12.resourceKey>
+    <!-- String.valueOf() is the method the converting chapter shows. -->
+    <sonar.issue.ignore.multicriteria.e13.ruleKey>java:S1153</sonar.issue.ignore.multicriteria.e13.ruleKey>
+    <sonar.issue.ignore.multicriteria.e13.resourceKey>**/basics/**/*.java</sonar.issue.ignore.multicriteria.e13.resourceKey>
+    <!-- The settled run calls System.gc() on purpose so that the String table grows before measuring. -->
+    <sonar.issue.ignore.multicriteria.e14.ruleKey>java:S1215</sonar.issue.ignore.multicriteria.e14.ruleKey>
+    <sonar.issue.ignore.multicriteria.e14.resourceKey>**/benchmark/*.java</sonar.issue.ignore.multicriteria.e14.resourceKey>
   </properties>
 
   <dependencies>
