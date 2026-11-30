@@ -1,6 +1,17 @@
 # Java String
 
+[![Build](https://github.com/SvenWoltmann/java-string/actions/workflows/build.yml/badge.svg)](https://github.com/SvenWoltmann/java-string/actions/workflows/build.yml)
+[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=SvenWoltmann_java-string&metric=sqale_rating)](https://sonarcloud.io/dashboard?id=SvenWoltmann_java-string)
+[![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=SvenWoltmann_java-string&metric=reliability_rating)](https://sonarcloud.io/dashboard?id=SvenWoltmann_java-string)
+[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=SvenWoltmann_java-string&metric=security_rating)](https://sonarcloud.io/dashboard?id=SvenWoltmann_java-string)
+
 The code of the HappyCoders.eu articles on strings in Java – one package per article.
+
+## Articles
+
+| Article | Package |
+|---|---|
+| Java String: Methods, Examples, and How It Works ([English](https://www.happycoders.eu/java/java-string/), [German](https://www.happycoders.eu/de/java/java-string/)) | `eu.happycoders.string.basics.en` (English), `eu.happycoders.string.basics` (German), `eu.happycoders.string.benchmark` (both) |
 
 ## Running the code
 
